@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Development Plan | Skill Gap Analysis</title>
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #ffffff;
+            color: #333333;
+            line-height: 1.5;
+            padding: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+            font-size: 11pt;
+        }
+        
+        /* Document Sections */
+        .section {
+            margin-bottom: 30px;
+            page-break-inside: avoid;
+        }
+        
+        h1 {
+            font-size: 24pt;
+            color: #1a365d;
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #2d3748;
+        }
+        
+        h2 {
+            font-size: 16pt;
+            color: #2d3748;
+            margin: 25px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #cbd5e0;
+        }
+        
+        h3 {
+            font-size: 13pt;
+            color: #4a5568;
+            margin: 15px 0 10px 0;
+        }
+        
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 10.5pt;
+        }
+        
+        th {
+            background-color: #2d3748;
+            color: white;
+            font-weight: bold;
+            text-align: left;
+            padding: 10px 8px;
+            border: 1px solid #cbd5e0;
+        }
+        
+        td {
+            padding: 10px 8px;
+            border: 1px solid #cbd5e0;
+            vertical-align: top;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f7fafc;
+        }
+        
+        /* Forms and Inputs */
+        .input-field {
+            width: 100%;
+            padding: 6px 8px;
+            border: 1px solid #cbd5e0;
+            border-radius: 4px;
+            font-size: 10.5pt;
+            margin: 3px 0;
+        }
+        
+        .input-field:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 1px #4299e1;
+        }
+        
+        textarea.input-field {
+            min-height: 60px;
+            resize: vertical;
+        }
+        
+        /* Special Elements */
+        .header-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .info-group {
+            margin-bottom: 12px;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            color: #4a5568;
+            display: block;
+            margin-bottom: 4px;
+        }
+        
+        .skill-rating {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        
+        .signature-section {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #cbd5e0;
+        }
+        
+        .signature-line {
+            width: 300px;
+            margin-top: 40px;
+            border-top: 1px solid #333;
+        }
+        
+        .signature-label {
+            margin-top: 5px;
+            font-size: 10pt;
+        }
+        
+        /* Print Styles */
+        @media print {
+            body {
+                padding: 15px;
+                font-size: 10pt;
+            }
+            
+            h1 {
+                font-size: 20pt;
+            }
+            
+            h2 {
+                font-size: 14pt;
+            }
+            
+            .section {
+                margin-bottom: 20px;
+            }
+            
+            table {
+                font-size: 9pt;
+            }
+            
+            th, td {
+                padding: 6px 5px;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+        
+        /* Controls */
+        .controls {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+        
+        button {
+            background-color: #4299e1;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 11pt;
+            margin: 5px;
+            display: inline-block;
+        }
+        
+        button:hover {
+            background-color: #3182ce;
+        }
+        
+        .print-btn {
+            background-color: #38a169;
+        }
+        
+        .print-btn:hover {
+            background-color: #2f855a;
+        }
+    </style>
+</head>
+<body>
+    <!-- Control Buttons -->
+    <div class="controls no-print">
+        <button onclick="fillSampleData()">Load Sample Data</button>
+        <button onclick="clearAllData()">Clear All</button>
+        <button onclick="window.print()" class="print-btn">Print / Save as PDF</button>
+    </div>
+
+    <h1>SKILL GAP ANALYSIS AND CAREER DEVELOPMENT PLAN</h1>
+    
+    <!-- Part 1: Vision & Economic Reality -->
+    <div class="section">
+        <h2>PART 1: THE VISION & ECONOMIC REALITY</h2>
+        
+        <div class="header-info">
+            <div>
+                <div class="info-group">
+                    <span class="info-label">Name:</span>
+                    <input type="text" class="input-field" id="name" placeholder="Enter your full name">
+                </div>
+                <div class="info-group">
+                    <span class="info-label">Register Number:</span>
+                    <input type="text" class="input-field" id="regNumber" placeholder="Enter your register number">
+                </div>
+            </div>
+            <div>
+                <div class="info-group">
+                    <span class="info-label">Department:</span>
+                    <input type="text" class="input-field" id="department" placeholder="e.g., Computer Science Engineering">
+                </div>
+                <div class="info-group">
+                    <span class="info-label">Target Role:</span>
+                    <input type="text" class="input-field" id="targetRole" placeholder="e.g., AI Researcher, Silicon Design Engineer">
+                </div>
+            </div>
+        </div>
+        
+        <h3>Target Identification</h3>
+        <p>List your Top 5 Dream Companies (or Top 5 Global Universities for Higher Studies):</p>
+        <table>
+            <thead>
+                <tr>
+                    <th width="10%">#</th>
+                    <th width="45%">Company/University Name</th>
+                    <th width="45%">Reason for Targeting</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td><input type="text" class="input-field" id="target1"></td><td><input type="text" class="input-field" id="reason1"></td></tr>
+                <tr><td>2</td><td><input type="text" class="input-field" id="target2"></td><td><input type="text" class="input-field" id="reason2"></td></tr>
+                <tr><td>3</td><td><input type="text" class="input-field" id="target3"></td><td><input type="text" class="input-field" id="reason3"></td></tr>
+                <tr><td>4</td><td><input type="text" class="input-field" id="target4"></td><td><input type="text" class="input-field" id="reason4"></td></tr>
+                <tr><td>5</td><td><input type="text" class="input-field" id="target5"></td><td><input type="text" class="input-field" id="reason5"></td></tr>
+            </tbody>
+        </table>
+        
+        <h3>The Compensation/Prestige Bar</h3>
+        <div class="info-group">
+            <span class="info-label">Expected Annual Salary Package / Target Scholarship Amount:</span>
+            <input type="text" class="input-field" id="compensation" placeholder="e.g., $120,000 or Full Scholarship + $35,000 stipend">
+        </div>
+        
+        <h3>The Role/Specialization</h3>
+        <div class="info-group">
+            <span class="info-label">Exact Department and Role:</span>
+            <input type="text" class="input-field" id="exactRole" placeholder="e.g., Silicon Design Engineer - RTL Design Team">
+        </div>
+        
+        <h3>The Job Description (JD) Reality Check</h3>
+        <div class="info-group">
+            <span class="info-label">Paste a real Job Description or Research Requirement:</span>
+            <textarea class="input-field" id="jobDescription" placeholder="Copy and paste the actual job description here..."></textarea>
+        </div>
+        
+        <h3>Top 5 Technical Skills Demanded</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th width="20%">Skill #</th>
+                    <th width="40%">Technical Skill Required</th>
+                    <th width="40%">Proof of Proficiency Plan (Beyond Certificate)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><input type="text" class="input-field" id="skill1" placeholder="Enter technical skill"></td>
+                    <td><input type="text" class="input-field" id="proof1" placeholder="Enter proof of proficiency plan"></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><input type="text" class="input-field" id="skill2" placeholder="Enter technical skill"></td>
+                    <td><input type="text" class="input-field" id="proof2" placeholder="Enter proof of proficiency plan"></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><input type="text" class="input-field" id="skill3" placeholder="Enter technical skill"></td>
+                    <td><input type="text" class="input-field" id="proof3" placeholder="Enter proof of proficiency plan"></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><input type="text" class="input-field" id="skill4" placeholder="Enter technical skill"></td>
+                    <td><input type="text" class="input-field" id="proof4" placeholder="Enter proof of proficiency plan"></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><input type="text" class="input-field" id="skill5" placeholder="Enter technical skill"></td>
+                    <td><input type="text" class="input-field" id="proof5" placeholder="Enter proof of proficiency plan"></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>The Gap Assessment</h3>
+        <p>Rate your current proficiency (1–10) in those 5 mandatory skills:</p>
+        <table>
+            <thead>
+                <tr>
+                    <th width="20%">Skill</th>
+                    <th width="20%">Current Proficiency (1-10)</th>
+                    <th width="30%">Gap Analysis</th>
+                    <th width="30%">Improvement Strategy</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input type="text" class="input-field" id="skillA" placeholder="Enter skill name"></td>
+                    <td><input type="text" class="input-field" id="ratingA" placeholder="1-10"></td>
+                    <td><input type="text" class="input-field" id="gapA" placeholder="Describe the gap"></td>
+                    <td><input type="text" class="input-field" id="strategyA"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" class="input-field" id="skillB"></td>
+                    <td><input type="text" class="input-field" id="ratingB" placeholder="1-10"></td>
+                    <td><input type="text" class="input-field" id="gapB" placeholder="Describe the gap"></td>
+                    <td><input type="text" class="input-field" id="strategyB"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" class="input-field" id="skillC"></td>
+                    <td><input type="text" class="input-field" id="ratingC" placeholder="1-10"></td>
+                    <td><input type="text" class="input-field" id="gapC" placeholder="Describe the gap"></td>
+                    <td><input type="text" class="input-field" id="strategyC"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" class="input-field" id="skillD"></td>
+                    <td><input type="text" class="input-field" id="ratingD" placeholder="1-10"></td>
+                    <td><input type="text" class="input-field" id="gapD" placeholder="Describe the gap"></td>
+                    <td><input type="text" class="input-field" id="strategyD"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" class="input-field" id="skillE"></td>
+                    <td><input type="text" class="input-field" id="ratingE" placeholder="1-10"></td>
+                    <td><input type="text" class="input-field" id="gapE" placeholder="Describe the gap"></td>
+                    <td><input type="text" class="input-field" id="strategyE"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <!-- Part 2: Skill Gap Analysis with Timeline -->
+    <div class="section">
+        <h2>PART 2: SKILL GAP ANALYSIS WITH TIMELINE</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th width="20%">Skill Category</th>
+                    <th width="15%">Current Level</th>
+                    <th width="20%">Gap Identified</th>
+                    <th width="20%">Action Plan to Improve</th>
+                    <th width="15%">Resources / Tools</th>
+                    <th width="10%">Target Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Technical Skills -->
+                <tr>
+                    <td><strong>Technical Skills</strong></td>
+                    <td><input type="text" class="input-field" id="techLevel"></td>
+                    <td><input type="text" class="input-field" id="techGap"></td>
+                    <td><textarea class="input-field" id="techPlan"></textarea></td>
+                    <td><input type="text" class="input-field" id="techResources"></td>
+                    <td><input type="text" class="input-field" id="techDate" placeholder="DD/MM/YYYY"></td>
+                </tr>
+                
+                <!-- Domain Knowledge -->
+                <tr>
+                    <td><strong>Domain Knowledge</strong></td>
+                    <td><input type="text" class="input-field" id="domainLevel"></td>
+                    <td><input type="text" class="input-field" id="domainGap"></td>
+                    <td><textarea class="input-field" id="domainPlan"></textarea></td>
+                    <td><input type="text" class="input-field" id="domainResources"></td>
+                    <td><input type="text" class="input-field" id="domainDate" placeholder="DD/MM/YYYY"></td>
+                </tr>
+                
+                <!-- Projects -->
+                <tr>
+                    <td><strong>Projects</strong></td>
+                    <td><input type="text" class="input-field" id="projectLevel"></td>
+                    <td><input type="text" class="input-field" id="projectGap"></td>
+                    <td><textarea class="input-field" id="projectPlan"></textarea></td>
+                    <td><input type="text" class="input-field" id="projectResources"></td>
+                    <td><input type="text" class="input-field" id="projectDate" placeholder="DD/MM/YYYY"></td>
+                </tr>
+                
+                <!-- Certifications -->
+                <tr>
+                    <td><strong>Certifications</strong></td>
+                    <td><input type="text" class="input-field" id="certLevel"></td>
+                    <td><input type="text" class="input-field" id="certGap"></td>
+                    <td><textarea class="input-field" id="certPlan"></textarea></td>
+                    <td><input type="text" class="input-field" id="certResources"></td>
+                    <td><input type="text" class="input-field" id="certDate" placeholder="DD/MM/YYYY"></td>
+                </tr>
+                
+                <!-- Soft Skills -->
+                <tr>
+                    <td><strong>Soft Skills</strong></td>
+                    <td><input type="text" class="input-field" id="softLevel"></td>
+                    <td><input type="text" class="input-field" id="softGap"></td>
+                    <td><textarea class="input-field" id="softPlan"></textarea></td>
+                    <td><input type="text" class="input-field" id="softResources"></td>
+                    <td><input type="text" class="input-field" id="softDate" placeholder="DD/MM/YYYY"></td>
+                </tr>
+                
+                <!-- Any Others -->
+                <tr>
+                    <td><strong>Any Others</strong></td>
+                    <td><input type="text" class="input-field" id="otherLevel"></td>
+                    <td><input type="text" class="input-field" id="otherGap"></td>
+                    <td><textarea class="input-field" id="otherPlan"></textarea></td>
+                    <td><input type="text" class="input-field" id="otherResources"></td>
+                    <td><input type="text" class="input-field" id="otherDate" placeholder="DD/MM/YYYY"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <!-- Part 3: Improvement Timeline -->
+    <div class="section">
+        <h2>PART 3: IMPROVEMENT TIMELINE</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th width="20%">Time Period</th>
+                    <th width="40%">Planned Activity</th>
+                    <th width="40%">Expected Outcome</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Week 1</strong></td>
+                    <td><textarea class="input-field" id="week1Activity"></textarea></td>
+                    <td><textarea class="input-field" id="week1Outcome"></textarea></td>
+                </tr>
+                <tr>
+                    <td><strong>Week 2</strong></td>
+                    <td><textarea class="input-field" id="week2Activity"></textarea></td>
+                    <td><textarea class="input-field" id="week2Outcome"></textarea></td>
+                </tr>
+                <tr>
+                    <td><strong>Week 3</strong></td>
+                    <td><textarea class="input-field" id="week3Activity"></textarea></td>
+                    <td><textarea class="input-field" id="week3Outcome"></textarea></td>
+                </tr>
+                <tr>
+                    <td><strong>Week 4</strong></td>
+                    <td><textarea class="input-field" id="week4Activity"></textarea></td>
+                    <td><textarea class="input-field" id="week4Outcome"></textarea></td>
+                </tr>
+                <tr>
+                    <td><strong>Month 2</strong></td>
+                    <td><textarea class="input-field" id="month2Activity"></textarea></td>
+                    <td><textarea class="input-field" id="month2Outcome"></textarea></td>
+                </tr>
+                <tr>
+                    <td><strong>Month 3</strong></td>
+                    <td><textarea class="input-field" id="month3Activity"></textarea></td>
+                    <td><textarea class="input-field" id="month3Outcome"></textarea></td>
+                </tr>
+                <tr>
+                    <td><strong>Month 4-6</strong></td>
+                    <td><textarea class="input-field" id="month46Activity"></textarea></td>
+                    <td><textarea class="input-field" id="month46Outcome"></textarea></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <!-- Self Declaration -->
+    <div class="section signature-section">
+        <h2>SELF-DECLARATION</h2>
+        <p>I confirm that this skill gap analysis and improvement plan is original, prepared by me, and aligned with my targeted role.</p>
+        
+        <div style="margin-top: 30px;">
+            <div style="float: left; width: 50%;">
+                <div class="signature-line"></div>
+                <div class="signature-label">Student Signature</div>
+            </div>
+            <div style="float: right; width: 40%;">
+                <div class="signature-line"></div>
+                <div class="signature-label">Date</div>
+            </div>
+            <div style="clear: both;"></div>
+        </div>
+    </div>
+
+    <script>
+        // Function to fill sample data for demonstration
+        function fillSampleData() {
+            // Personal Information
+            document.getElementById('name').value = 'Rahul Kumar';
+            document.getElementById('regNumber').value = 'CS20231045';
+            document.getElementById('department').value = 'Computer Science Engineering';
+            document.getElementById('targetRole').value = 'AI Research Scientist';
+            
+            // Target Companies
+            document.getElementById('target1').value = 'Google DeepMind';
+            document.getElementById('reason1').value = 'Leading AI research, innovative projects';
+            document.getElementById('target2').value = 'OpenAI';
+            document.getElementById('reason2').value = 'Cutting-edge LLM research';
+            document.getElementById('target3').value = 'Microsoft Research';
+            document.getElementById('reason3').value = 'Strong industry-academia collaboration';
+            document.getElementById('target4').value = 'Stanford University (MS)';
+            document.getElementById('reason4').value = 'Top AI research program';
+            document.getElementById('target5').value = 'MIT CSAIL';
+            document.getElementById('reason5').value = 'Pioneering AI research';
+            
+            // Compensation
+            document.getElementById('compensation').value = '$180,000 annual package / Full Scholarship + $40,000 stipend';
+            document.getElementById('exactRole').value = 'AI Research Scientist - Machine Learning Division';
+            
+            // Job Description
+            document.getElementById('jobDescription').value = 'Seeking AI Researcher with strong background in deep learning, natural language processing, and computer vision. PhD or equivalent experience required. Must have publications in top conferences (NeurIPS, ICML, CVPR). Experience with PyTorch, TensorFlow, and large-scale distributed training.';
+            
+            // Skills
+            document.getElementById('skill1').value = 'Deep Learning (PyTorch/TensorFlow)';
+            document.getElementById('proof1').value = 'Build and deploy 2 novel ML models on GitHub with documentation';
+            document.getElementById('skill2').value = 'Natural Language Processing';
+            document.getElementById('proof2').value = 'Publish research paper or technical blog on transformer architectures';
+            document.getElementById('skill3').value = 'Research Publication Record';
+            document.getElementById('proof3').value = 'Submit paper to NeurIPS/ICML workshop';
+            document.getElementById('skill4').value = 'Distributed Systems for ML';
+            document.getElementById('proof4').value = 'Complete AWS/GCP certification + project using distributed training';
+            document.getElementById('skill5').value = 'Mathematical Foundations';
+            document.getElementById('proof5').value = 'Complete advanced courses with problem-solving portfolio';
+            
+            // Gap Assessment
+            document.getElementById('skillA').value = 'Deep Learning';
+            document.getElementById('ratingA').value = '7';
+            document.getElementById('gapA').value = 'Need experience with production deployment';
+            document.getElementById('strategyA').value = 'Build end-to-end ML pipeline with Docker/Kubernetes';
+            
+            document.getElementById('skillB').value = 'NLP Research';
+            document.getElementById('ratingB').value = '6';
+            document.getElementById('gapB').value = 'Limited experience with latest transformer models';
+            document.getElementById('strategyB').value = 'Implement BERT, GPT variants from scratch';
+            
+            // Skill Gap Analysis
+            document.getElementById('techLevel').value = 'Intermediate';
+            document.getElementById('techGap').value = 'Lack of production ML experience';
+            document.getElementById('techPlan').value = 'Complete 3 end-to-end ML projects with deployment';
+            document.getElementById('techResources').value = 'Coursera ML Engineering, AWS ML Specialty, GitHub';
+            document.getElementById('techDate').value = '30/06/2024';
+            
+            // Timeline
+            document.getElementById('week1Activity').value = 'Research target companies & roles, analyze 10 JDs';
+            document.getElementById('week1Outcome').value = 'Clear understanding of required skills';
+            
+            document.getElementById('week2Activity').value = 'Start advanced ML course (fast.ai / DeepLearning.ai)';
+            document.getElementById('week2Outcome').value = 'Complete first module, implement basic models';
+            
+            alert('Sample data loaded! You can now edit or print the document.');
+        }
+        
+        // Function to clear all data
+        function clearAllData() {
+            const inputs = document.querySelectorAll('input, textarea');
+            inputs.forEach(input => {
+                input.value = '';
+            });
+            alert('All data cleared!');
+        }
+        
+        // Auto-save functionality (basic)
+        function saveData() {
+            const data = {};
+            document.querySelectorAll('input, textarea').forEach(input => {
+                data[input.id] = input.value;
+            });
+            localStorage.setItem('careerPlanData', JSON.stringify(data));
+        }
+        
+        // Auto-load saved data
+        window.addEventListener('load', function() {
+            const saved = localStorage.getItem('careerPlanData');
+            if (saved) {
+                const data = JSON.parse(saved);
+                Object.keys(data).forEach(key => {
+                    const element = document.getElementById(key);
+                    if (element) element.value = data[key];
+                });
+            }
+        });
+        
+        // Auto-save on input change
+        document.addEventListener('input', function() {
+            saveData();
+        });
+    </script>
+</body>
+</html>
